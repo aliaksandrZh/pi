@@ -4,5 +4,6 @@ agent/bin
 agent/install
 agent/models-store.json
 agent/sessions
+agent/missions
 agent/staging
 agent/web-search-cache/
