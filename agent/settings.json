@@ -12,7 +12,9 @@
     "~/Programming/pi/skills/plugins/dotnet-diag/skills/microbenchmarking",
     "~/Programming/pi/skills/plugins/dotnet-data/skills/optimizing-ef-core-queries",
     "~/Programming/pi/skills/plugins/dotnet-msbuild/skills/binlog-generation",
-    "~/Programming/pi/skills/plugins/dotnet-msbuild/skills/binlog-failure-analysis"
+    "~/Programming/pi/skills/plugins/dotnet-msbuild/skills/binlog-failure-analysis",
+    "~/Programming/pi/skills/plugins/dotnet-ai/skills/technology-selection",
+    "~/Programming/pi/agent-framework-builder-dotnet"
   ],
   "packages": [
     "npm:pi-web-access",
@@ -21,6 +23,7 @@
   ],
   "extensionChangelogVersions": {
     "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0",
-    "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.88.1"
-  }
+    "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.89.0"
+  },
+  "quietStartup": true
 }
