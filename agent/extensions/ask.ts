@@ -1,5 +1,5 @@
 export default function (pi) {
-  pi.registerCommand("ask", {
+  pi.registerCommand("q", {
     description: "Ask a question without modifying anything",
     handler: async (args, ctx) => {
       pi.sendUserMessage(

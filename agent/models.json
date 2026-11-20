@@ -22,7 +22,7 @@
       ]
     },
     "ollama-local": {
-      "baseUrl": "http://:11434/v1",
+      "baseUrl": "http://192.168.31.30:11434/v1",
       "api": "openai-completions",
       "apiKey": "ollama",
       "models": [
@@ -63,11 +63,11 @@
           "contextWindow": 125000
         },
         {
-          "id": "mistral-3:3b",
+          "id": "ministral-3:3b",
           "contextWindow": 256000
         },
         {
-          "id": "mistral-3:8b",
+          "id": "ministral-3:8b",
           "contextWindow": 256000
         },
         {
