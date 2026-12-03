@@ -22,17 +22,13 @@
       ]
     },
     "ollama-local": {
-      "baseUrl": "http://192.168.31.30:11434/v1",
+      "baseUrl": "http://192.168.31.19:11434/v1",
       "api": "openai-completions",
       "apiKey": "ollama",
       "models": [
         {
           "id": "qwen3.5:4b",
           "contextWindow": 256000
-        },
-        {
-          "id": "qwen2.5-coder:7b",
-          "contextWindow": 32000
         },
         {
           "id": "gemma4:e2b",
@@ -47,15 +43,7 @@
           "contextWindow": 128000
         },
         {
-          "id": "deepseek-r1:1.5b",
-          "contextWindow": 128000
-        },
-        {
           "id": "mimo-v2.6:9b",
-          "contextWindow": 256000
-        },
-        {
-          "id": "lfm3:1.7b",
           "contextWindow": 256000
         },
         {
@@ -76,14 +64,6 @@
         },
         {
           "id": "granite4.1:3b",
-          "contextWindow": 128000
-        },
-        {
-          "id": "llama3.2:3b",
-          "contextWindow": 128000
-        },
-        {
-          "id": "llama3.1:8b",
           "contextWindow": 128000
         }
       ]
