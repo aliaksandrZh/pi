@@ -18,7 +18,21 @@
     "{\"source\":\"npm:pi-lens\",\"scope\":\"user\"}": "4.5.1"
   },
   "subagents": {
-    "disableBuiltins": true,
+    "agentOverrides": {
+      "scout": { "disabled": false, "tools": "inherit" },
+      "researcher": { "disabled": false, "tools": "inherit" },
+      "evidence-auditor": { "disabled": true },
+      "worker": { "disabled": true },
+      "reviewer": { "disabled": true },
+      "oracle": { "disabled": true },
+      "delegate": { "disabled": true },
+      "claude-code": { "disabled": true },
+      "claude-code-writer": { "disabled": true },
+      "codex-exec": { "disabled": true },
+      "codex-exec-writer": { "disabled": true },
+      "cursor-agent": { "disabled": true },
+      "cursor-agent-writer": { "disabled": true }
+    },
     "defaultInheritGlobalContext": true,
     "inheritSkills": true,
     "inheritProjectContext": true
