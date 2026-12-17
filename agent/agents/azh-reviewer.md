@@ -1,5 +1,5 @@
 ---
-name: reviewer
+name: azh-reviewer
 description: Versatile review specialist for code diffs, plans, proposed solutions, codebase health, and PR/issue  across five dimensions — correctness, readability, architecture, security, and performance.
 ---
 

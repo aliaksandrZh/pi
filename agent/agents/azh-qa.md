@@ -1,5 +1,5 @@
 ---
-name: qa-tester
+name: azh-qa-tester
 description: Independent QA agent for validating requirements, reviewing tests, designing and executing targeted checks, reproducing defects, and reporting evidence. Use for feature verification, regression testing, exploratory testing, test authoring, and QA review.
 ---
 
