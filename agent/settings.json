@@ -4,7 +4,6 @@
   "defaultModel": "glm-5.3-flash",
   "skills": [
     "~/.agents/skills/**"
-    
   ],
   "packages": [
     "npm:modern-web-guidance",
@@ -12,11 +11,6 @@
     "npm:pi-web-access",
     "npm:pi-playwright"
   ],
-  "extensionChangelogVersions": {
-    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0",
-    "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.90.0",
-    "{\"source\":\"npm:pi-lens\",\"scope\":\"user\"}": "4.5.1"
-  },
   "subagents": {
     "agentOverrides": {
       "scout": { "disabled": false, "tools": "inherit" },
