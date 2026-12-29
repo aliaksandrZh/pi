@@ -1,19 +1,11 @@
 {
   "mcpServers": {
-    "binlog": {
-      "command": "dotnet",
-      "args": [
-        "dnx",
-        "Microsoft.AITools.BinlogMcp",
-        "--yes",
-        "--prerelease"
-      ]
-    },
-    "playwright": {
+    "sweethome3d": {
       "command": "npx",
       "args": [
         "-y",
-        "@playwright/mcp@latest"
+        "mcp-remote@0.14.3",
+        "http://127.0.0.1:9877/mcp"
       ]
     }
   }
