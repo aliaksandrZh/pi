@@ -7,3 +7,6 @@ agent/sessions
 agent/missions
 agent/staging
 agent/web-search-cache/
+agent/pi-hermes-memory/
+agent/projects-memory/
+agent/.pi-hermes-locks.sqlite*

@@ -1,5 +1,4 @@
 {
-  "lastChangelogVersion": "1.6.1",
   "defaultProvider": "opencode-go",
   "defaultModel": "glm-5.3-flash",
   "skills": [
@@ -9,23 +8,52 @@
     "npm:modern-web-guidance",
     "npm:pi-subagents",
     "npm:pi-web-access",
-    "npm:pi-playwright"
+    "npm:pi-playwright",
+    "npm:pi-hermes-memory"
   ],
   "subagents": {
     "agentOverrides": {
-      "scout": { "disabled": false, "tools": "inherit" },
-      "researcher": { "disabled": false, "tools": "inherit" },
-      "evidence-auditor": { "disabled": true },
-      "worker": { "disabled": true },
-      "reviewer": { "disabled": true },
-      "oracle": { "disabled": true },
-      "delegate": { "disabled": true },
-      "claude-code": { "disabled": true },
-      "claude-code-writer": { "disabled": true },
-      "codex-exec": { "disabled": true },
-      "codex-exec-writer": { "disabled": true },
-      "cursor-agent": { "disabled": true },
-      "cursor-agent-writer": { "disabled": true }
+      "scout": {
+        "disabled": false,
+        "tools": "inherit"
+      },
+      "researcher": {
+        "disabled": false,
+        "tools": "inherit"
+      },
+      "evidence-auditor": {
+        "disabled": true
+      },
+      "reviewer": {
+        "disabled": true
+      },
+      "oracle": {
+        "disabled": true
+      },
+      "delegate": {
+        "disabled": true
+      },
+      "claude-code": {
+        "disabled": true
+      },
+      "claude-code-writer": {
+        "disabled": true
+      },
+      "codex-exec": {
+        "disabled": true
+      },
+      "codex-exec-writer": {
+        "disabled": true
+      },
+      "cursor-agent": {
+        "disabled": true
+      },
+      "cursor-agent-writer": {
+        "disabled": true
+      },
+      "worker": {
+        "disabled": true
+      }
     },
     "defaultInheritGlobalContext": true,
     "inheritSkills": true,
